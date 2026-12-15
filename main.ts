@@ -1,6 +1,6 @@
 // Kiln & Crackle entrypoint (Node 22, standard library only).
-// The game is the static site in game/ beside this file: two porcelain vessels,
-// seven ceramic flaws to spot, molten gold poured into every find, one growing
+// The game is the static site in game/ beside this file: two dense kiln workshop panels,
+// fourteen workshop differences to spot, molten gold poured into every find, one growing
 // gold vein, and kiln heat climbing against the player. This program copies
 // game/ and screenshots/ to the output directory and writes dossier.json with
 // the vendored make.fun library, byte-identical on every run.
